@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Slide-referenced revision, worked attention mathematics and interactive practice for Transformers & LLMs Modules 1–5.">
+  <title>Transformers &amp; LLMs | Midterm Study Hub</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./math.js"></script>
+  <script defer src="./lessons.js"></script>
+  <script defer src="./questions.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="masthead">
+    <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">[Q]</span><span>Transformers &amp; LLMs<small>Midterm Study Hub</small></span></a>
+    <button type="button" data-action="search" class="search-entry">Search concepts <kbd>/</kbd></button>
+    <button type="button" data-action="theme" id="theme">Dark theme</button>
+  </header>
+  <div class="layout">
+    <aside class="rail">
+      <nav aria-label="Study hub">
+        <a href="#home">Overview</a><a href="#modules">Revision</a><a href="#math">Mathematics</a>
+        <a href="#bank">Question bank</a><a href="#builder">Exam builder</a><a href="#sprint">Two-hour review</a><a href="#progress">Progress</a>
+      </nav>
+      <section class="rail-modules" aria-label="Module index" id="rail-modules"></section>
+    </aside>
+    <main id="content" tabindex="-1">
+      <noscript><h1>Transformers &amp; LLMs</h1><p>Enable JavaScript to use the lessons, question bank, and exams.</p></noscript>
+    </main>
+  </div>
+  <dialog id="search-modal" aria-labelledby="search-title">
+    <form method="dialog" class="dialog-top"><h2 id="search-title">Search the hub</h2><button>Close</button></form>
+    <label for="query">Search lessons and practice questions</label>
+    <input type="search" id="query" placeholder="Try positional encoding" autocomplete="off">
+    <div id="search-results"></div>
+  </dialog>
+  <dialog id="confirm-modal" aria-labelledby="confirm-title">
+    <form method="dialog">
+      <h2 id="confirm-title"></h2><p id="confirm-detail"></p>
+      <div class="actions"><button value="cancel" autofocus>Cancel</button><button class="primary" value="yes" id="confirm-yes">Confirm</button></div>
+    </form>
+  </dialog>
+  <div class="sr-only" id="announcement" role="status"></div>
+</body>
+</html>
